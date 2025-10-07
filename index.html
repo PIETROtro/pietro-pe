@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="scrept.js" defer></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body onload="aoCarregar()">
+    <div id="div_normal" class="centered">
+     <h1>CONTROLE DE PEDÁGIO</h1>
+     <form onsubmit="enviarTicket()">
+        <label for="input_placa">PLACA DO VEÍCULO</label>
+        <input type="text" id="input_placa" placeholder="XXX-XXXX" required>
+        <br>
+        <label for="input_hora_A">HORA EM QUE O VEÍCULO PASSOU PELA PRIMEIRA PARADA (A) ENTRADA</label>
+        <input type="time" id="input_hora_A">
+        <br>
+        <label for="input_hora_B">HORA EM QUE O VEÍCULO PASSOU PELA SEGUNDA PARADA (B) SAIDA</label>
+        <input type="time" id="input_hora_B">
+        <br>
+        <input type="submit" value="Enviar">
+        <button onclick="finalizarTurno()" type="button">FINALIZAR TURNO</button>
+     </form>
+    </div>
+    <div id="div_info" class="centered" style="display: none;">
+        <h1>TURNO FINALIZADO</h1>
+        <p id="result"></p>
+        <button onclick="voltar()">Voltar</button>
+    </div>
+    </form>
+</body>
+</html>
